@@ -29,18 +29,18 @@ Australia-based game designer, currently studying at AIE. I focus on systems des
 </td>
 <td width="33%" valign="top">
 
-**🔧 [FlowForge](https://github.com/BlatcDev)**
+**🔧 Waypoint**
 
 `tool` &nbsp; `🔧 in progress`
 
-A design tool built for game designers
+A Waypoint plugin for Unreal Engine 5
 
 </td>
 <td width="33%" valign="top">
 
-**🎮 [REDACTED]**
+**🎮 [UNTITLED]**
 
-`game` &nbsp; `🔒 classified`
+`game` &nbsp; `🔒 coming soon`
 
 A game prototype I'm currently developing.
 
